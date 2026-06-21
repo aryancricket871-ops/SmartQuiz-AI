@@ -1,5 +1,9 @@
-body { background: #0f172a; color: #f8fafc; font-family: 'Segoe UI', sans-serif; display: flex; justify-content: center; padding: 20px; }
-.card { background: #1e293b; padding: 25px; border-radius: 20px; width: 100%; max-width: 400px; box-shadow: 0 0 20px rgba(59, 130, 246, 0.3); text-align: center; }
-button { background: #3b82f6; border: none; padding: 15px; color: white; border-radius: 12px; width: 100%; margin-top: 15px; cursor: pointer; }
-input { width: 100%; padding: 12px; margin: 10px 0; border-radius: 10px; border: 1px solid #334155; background: #0f172a; color: white; box-sizing: border-box; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #0f172a; font-family: 'Segoe UI', sans-serif; color: white; display: flex; justify-content: center; align-items: center; height: 100vh; overflow: hidden; }
 
+.app-container { width: 100%; max-width: 400px; height: 100%; background: #1e293b; display: flex; flex-direction: column; padding: 20px; box-shadow: 0 0 20px rgba(0,0,0,0.5); }
+
+.quiz-card { background: #334155; padding: 25px; border-radius: 20px; text-align: center; margin-top: auto; margin-bottom: auto; }
+
+button { background: #3b82f6; border: none; padding: 15px; color: white; border-radius: 12px; width: 100%; margin-top: 10px; font-weight: bold; transition: 0.2s; }
+button:active { transform: scale(0.98); background: #2563eb; }
